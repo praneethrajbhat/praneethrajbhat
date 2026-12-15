@@ -16,7 +16,6 @@
   Developing practical security tools and sharing them with the wider technical community.
 </div>
 
-
 ## GitHub Stats
 
 <p align="center">
@@ -29,9 +28,6 @@
 </p>
 
 <sub>Automatically updated daily using GitHub Actions.</sub>
-
-## Software & open-source projects
-
 
 ## Software & open-source projects
 
