@@ -7,6 +7,24 @@ Developing practical security tools and sharing them with the wider technical co
 
 </div>
 
+## GitHub Stats
+
+<div align="center">
+  <img width="48%" src="./profile/stats.svg" alt="GitHub statistics"/>
+  <img width="48%" src="./profile/top-langs.svg" alt="Most used languages"/>
+</div>
+
+<div align="center">
+  <img width="96%" src="./profile/streak.svg" alt="Contribution streak"/>
+</div>
+
+<sub>Automatically updated daily using GitHub Actions.</sub>
+
+---
+
+<div align="center">
+  <a href="https://raj-bhat.com">raj-bhat.com</a>
+</div>
 ## Software & open-source projects
 
 <div align="center">
@@ -57,21 +75,3 @@ Developing practical security tools and sharing them with the wider technical co
 [All technical articles](https://raj-bhat.com/blog/)
 
 
-## GitHub Stats
-
-<div align="center">
-  <img width="48%" src="./profile/stats.svg" alt="GitHub statistics"/>
-  <img width="48%" src="./profile/top-langs.svg" alt="Most used languages"/>
-</div>
-
-<div align="center">
-  <img width="96%" src="./profile/streak.svg" alt="Contribution streak"/>
-</div>
-
-<sub>Automatically updated daily using GitHub Actions.</sub>
-
----
-
-<div align="center">
-  <a href="https://raj-bhat.com">raj-bhat.com</a>
-</div>
