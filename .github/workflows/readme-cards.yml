@@ -1,0 +1,62 @@
+
+name: Update README cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-cards
+  cancel-in-progress: false
+
+env:
+  THEME: "hide_border=true&bg_color=0D1117&title_color=D3AE41&icon_color=D3AE41&text_color=C9D1D9"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Generate GitHub statistics
+        uses: stats-organization/github-readme-stats-action@e856fc8de9d7729b463c468911e232cfbdc3d55e
+        with:
+          card: stats
+          options: "username=praneethrajbhat&show_icons=true&include_all_commits=true&hide_rank=true&${{ env.THEME }}"
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate language statistics
+        uses: stats-organization/github-readme-stats-action@e856fc8de9d7729b463c468911e232cfbdc3d55e
+        with:
+          card: top-langs
+          options: "username=praneethrajbhat&layout=compact&langs_count=8&${{ env.THEME }}"
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate contribution streak
+        uses: DenverCoder1/github-readme-streak-stats@51cfb8879073b4c016ce6286016de0b14d179077
+        with:
+          options: "user=praneethrajbhat&hide_border=true&disable_animations=true&background=0D1117&stroke=043465&ring=D3AE41&fire=D3AE41&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=D3AE41&sideLabels=D3AE41&dates=8B949E"
+          path: profile/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit generated statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile/stats.svg profile/top-langs.svg profile/streak.svg
+
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+
+          git commit -m "chore: refresh profile statistics"
+          git push
