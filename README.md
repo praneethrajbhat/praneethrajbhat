@@ -19,22 +19,20 @@
 
 ## GitHub Stats
 
-<div align="center">
-  <img width="48%" src="./profile/stats.svg" alt="GitHub statistics"/>
+<p align="center">
+  <img width="48%" src="./profile/stats.svg?v=2" alt="GitHub statistics"/>
   <img width="48%" src="./profile/top-langs.svg" alt="Most used languages"/>
-</div>
+</p>
 
-<div align="center">
-  <img width="96%" src="./profile/streak.svg" alt="Contribution streak"/>
-</div>
+<p align="center">
+  <img width="85%" src="./profile/streak.svg" alt="Contribution streak"/>
+</p>
 
 <sub>Automatically updated daily using GitHub Actions.</sub>
 
----
+## Software & open-source projects
 
-<div align="center">
-  <a href="https://raj-bhat.com">raj-bhat.com</a>
-</div>
+
 ## Software & open-source projects
 
 <div align="center">
