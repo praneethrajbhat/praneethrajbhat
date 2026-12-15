@@ -1,30 +1,40 @@
 <div align="center">
+<img src="profile/banner.svg" width="100%" alt="Raj Bhat — Praneethraj Bhat. Cybersecurity engineer. Engineering security. Automating complexity. Building in the open." />
 
-<img src="profile/banner.svg" alt="Raj Bhat | Praneethraj | Cybersecurity Engineering" width="100%" />
+[Website](https://raj-bhat.com) · [LinkedIn](https://www.linkedin.com/in/raj--bhat) · [TryHackMe](https://tryhackme.com/p/prbhat)
 
-[![Website](https://img.shields.io/badge/Website-043465?style=for-the-badge&logo=googlechrome&logoColor=d3ae41)](https://raj-bhat.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-043465?style=for-the-badge&logoColor=d3ae41)](https://www.linkedin.com/in/raj--bhat)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-043465?style=for-the-badge&logo=tryhackme&logoColor=d3ae41)](https://tryhackme.com/p/prbhat)
-
-Cybersecurity engineer based in the United Kingdom. MSc Cybersecurity, with a focus on vulnerability management, security automation and independent software development.
-
-[Projects](#featured-projects) · [Technical stack](#technical-stack) · [Research](#research--publications) · [Activity](#github-activity)
+Developing practical security tools and sharing them with the wider technical community.
 
 </div>
 
-## Featured projects
+## Software & open-source projects
 
 <div align="center">
-<a href="https://vulnops.raj-bhat.com"><img src="profile/vulnops.svg" width="48%" alt="VulnOps: vulnerability remediation automation" /></a>
-<img src="profile/keepsoul.svg" width="48%" alt="WP-KeepSoul: WordPress malware detection and recovery, under development" />
-<img src="profile/threatintel.svg" width="48%" alt="ThreatIntel: threat intelligence research" />
-<img src="profile/utilities.svg" width="48%" alt="Open-source utilities: public releases planned" />
+<a href="https://vulnops.raj-bhat.com"><img src="profile/vulnops.svg" width="48%" alt="VulnOps: Vulnerability remediation automation — Software platform" /></a>
+<img src="profile/threatintel.svg" width="48%" alt="ThreatIntel: Threat intelligence and analysis — Research initiative" />
 </div>
 
-## Technical stack
+### Development roadmap
 
-<img src="profile/stack-1.svg" width="100%" alt="Vulnerability management, endpoint security, cloud and identity, security operations: Tenable, Qualys, CrowdStrike, Defender, FortiEDR, Azure, Entra, Intune, AWS, Sentinel, Darktrace, KQL and playbooks" />
-<img src="profile/stack-2.svg" width="100%" alt="Email and network security, automation, infrastructure and governance: Mimecast, Zscaler, PowerShell, Python, Graph API, Git, PHP, Linux, Windows Server, WSUS, SCCM, ISO 27001 and NIST CSF" />
+<div align="center">
+<img src="profile/keepsoul.svg" width="48%" alt="WP-KeepSoul v2: WordPress malware detection and recovery — Upgrade planned" />
+<img src="profile/cve-mapper.svg" width="48%" alt="CVE-to-MITRE Mapper: Evidence-based ATT&amp;CK correlation — Planned" />
+<img src="profile/falcon.svg" width="48%" alt="Falcon Playbook Builder: Security workflow design and validation — Planned" />
+<img src="profile/securepaste.svg" width="48%" alt="SecurePaste: Temporary text sharing — Planned" />
+<img src="profile/validator.svg" width="48%" alt="Remediation Validator: Endpoint remediation verification — Proposed" />
+<img src="profile/servicepath.svg" width="48%" alt="ServicePath Auditor: Windows service security auditing — Proposed" />
+<img src="profile/patch-intel.svg" width="48%" alt="Patch Intelligence: CVE and security update correlation — Proposed" />
+<img src="profile/headers.svg" width="48%" alt="Security Header Auditor: Web security configuration analysis — Proposed" />
+<img src="profile/kb-downloader.svg" width="48%" alt="Windows KB Downloader: Identify required KBs and download updates — Planned" />
+</div>
+
+<sub>Roadmap entries are planned or proposed, not released open-source software. Repository links will be added when published.</sub>
+
+[Browse public repositories](https://github.com/praneethrajbhat?tab=repositories)
+
+## Technical expertise
+
+<img src="profile/stack.svg" width="100%" alt="Security Operations &amp; Engineering: CrowdStrike · Microsoft Defender · Darktrace · FortiEDR · CrowdStrike Playbooks; Vulnerability &amp; Infrastructure Management: Tenable · Qualys · Microsoft Intune · Azure Update Manager · Azure Arc · SCCM; Cloud &amp; Identity Security: Microsoft Azure · AWS · Entra ID · AD; Network &amp; Email Security: Zscaler ZIA/ZPA · Mimecast · KnowBe4; Security Automation &amp; Development: PowerShell · Python · Microsoft Graph API · REST APIs · PHP · Git" />
 
 ## Education & certifications
 
@@ -32,21 +42,25 @@ Cybersecurity engineer based in the United Kingdom. MSc Cybersecurity, with a fo
 
 ## Research & publications
 
-<img src="profile/research.svg" width="100%" alt="Postgraduate research: WordPress malware detection and recovery" />
+### Academic research
 
-<a href="https://raj-bhat.com/blog/building-vulnops-from-detection-to-remediation/"><img src="profile/article-vulnops.svg" width="100%" alt="Building VulnOps" /></a>
+<a href="https://raj-bhat.com"><img src="profile/iot.svg" width="100%" alt="Conceptual Design of Driver Assistance Application using IoT — Academic research · Portfolio" /></a>
 
-<a href="https://raj-bhat.com/blog/posts/when-the-blue-tick-becomes-a-weapon.html"><img src="profile/article-phishing.svg" width="100%" alt="When the Blue Tick Becomes a Weapon" /></a>
+<a href="https://raj-bhat.com/downloads/keepsoul/v1/WP-Keep-Soul-Report.pdf"><img src="profile/wp-report.svg" width="100%" alt="WP-KeepSoul — Malware Detection and Recovery — Postgraduate research report · PDF" /></a>
 
-## Open-source contributions
+### Selected technical publications
 
-[Browse public repositories](https://github.com/praneethrajbhat?tab=repositories) · [Technical blog](https://raj-bhat.com/blog/)
+<a href="https://raj-bhat.com/blog/building-vulnops-from-detection-to-remediation/"><img src="profile/article-vulnops.svg" width="100%" alt="Building VulnOps: From Detection to Remediation — Technical article · Security engineering" /></a>
+
+<a href="https://raj-bhat.com/blog/designing-rollback-mechanisms-vulnerability-remediation/"><img src="profile/article-rollback.svg" width="100%" alt="Designing Rollback Mechanisms for Vulnerability Remediation — Technical article · Remediation engineering" /></a>
+
+[All technical articles](https://raj-bhat.com/blog/)
 
 ## GitHub activity
 
-<img src="profile/stats.svg" width="100%" alt="Public GitHub repository statistics" />
+<img src="profile/stats.svg" width="100%" alt="Public repository statistics; generated by GitHub Actions" />
 
-<sub>Repository metrics refreshed by GitHub Actions. Stars and forks indicate attention, not verified adoption.</sub>
+<sub>Weekly public repository metrics. Stars and forks indicate attention, not verified adoption.</sub>
 
 ---
 
