@@ -1,6 +1,11 @@
 <div align="center">
 <img src="profile/banner.svg" width="100%" alt="Raj Bhat — Praneethraj Bhat. Cybersecurity engineer. Engineering security. Automating complexity. Building in the open." />
-
+<div align="center">
+  <a href="https://raj-bhat.com">
+    <img src="https://raj-bhat.com/assets/logo-TeITGLea.png"
+         width="100" alt="Raj Bhat Logo"/>
+  </a>
+</div>
 [Website](https://raj-bhat.com) · [LinkedIn](https://www.linkedin.com/in/raj--bhat) · [TryHackMe](https://tryhackme.com/p/prbhat)
 
 Developing practical security tools and sharing them with the wider technical community.
